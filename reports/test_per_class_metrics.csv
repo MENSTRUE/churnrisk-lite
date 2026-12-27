@@ -1,0 +1,3 @@
+class,precision,recall,f1,support
+retained,0.883099,0.810078,0.845013,774
+churn_risk,0.568915,0.700361,0.627832,277

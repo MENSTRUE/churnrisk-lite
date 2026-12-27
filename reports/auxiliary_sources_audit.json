@@ -1,0 +1,104 @@
+{
+  "data_dir": "/kaggle/input/datasets/wafabila/day-74-dataset/day74_churnrisk_lite",
+  "files": [
+    {
+      "file": "bank_customer_churn_10k.csv",
+      "size_bytes": 684858,
+      "rows": 10000,
+      "columns": [
+        "RowNumber",
+        "CustomerId",
+        "Surname",
+        "CreditScore",
+        "Geography",
+        "Gender",
+        "Age",
+        "Tenure",
+        "Balance",
+        "NumOfProducts",
+        "HasCrCard",
+        "IsActiveMember",
+        "EstimatedSalary",
+        "Exited"
+      ]
+    },
+    {
+      "file": "ibm_telco_customer_churn.csv",
+      "size_bytes": 970457,
+      "rows": 7043,
+      "columns": [
+        "customerID",
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges",
+        "Churn"
+      ]
+    },
+    {
+      "file": "openml_telecom_churn_40701.csv",
+      "size_bytes": 416569,
+      "rows": 5000,
+      "columns": [
+        "state",
+        "account_length",
+        "area_code",
+        "phone_number",
+        "international_plan",
+        "voice_mail_plan",
+        "number_vmail_messages",
+        "total_day_minutes",
+        "total_day_calls",
+        "total_day_charge",
+        "total_eve_minutes",
+        "total_eve_calls",
+        "total_eve_charge",
+        "total_night_minutes",
+        "total_night_calls",
+        "total_night_charge",
+        "total_intl_minutes",
+        "total_intl_calls",
+        "total_intl_charge",
+        "number_customer_service_calls",
+        "class"
+      ]
+    },
+    {
+      "file": "uci_iranian_telecom_churn.csv",
+      "size_bytes": 131728,
+      "rows": 3150,
+      "columns": [
+        "Call  Failure",
+        "Complains",
+        "Subscription  Length",
+        "Charge  Amount",
+        "Seconds of Use",
+        "Frequency of use",
+        "Frequency of SMS",
+        "Distinct Called Numbers",
+        "Age Group",
+        "Tariff Plan",
+        "Status",
+        "Age",
+        "Customer Value",
+        "Churn"
+      ]
+    }
+  ],
+  "dataset_sources_txt": "Project : Day 74 - ChurnRisk Lite\n================================================================\nOfficial Upstream Sources & Quick Audit:\n\n- File   : ibm_telco_customer_churn.csv\n  URL    : https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv\n  Note   : IBM Telco Customer Churn (tenure, monthly charges, contract, Churn)\n  Status : SUCCESS\n  Audit  : rows=7,043 | cols(21)=['customerID', 'gender', 'SeniorCitizen', 'Partner', 'Dependents', 'tenure', 'PhoneService', 'MultipleLines']... | label[Churn]={'No': 5174, 'Yes': 1869}\n\n- File   : openml_telecom_churn_40701.csv\n  URL    : https://www.openml.org/d/40701\n  Note   : Telecom Churn with usage minutes + customer service calls (complaints) + churn label\n  Status : SUCCESS\n  Audit  : rows=5,000 | cols(21)=['state', 'account_length', 'area_code', 'phone_number', 'international_plan', 'voice_mail_plan', 'number_vmail_messages', 'total_day_minutes']... | label[class]={0: 4293, 1: 707}\n\n=== EXPANSION SOURCES (Day 74) ===\n\n- File   : bank_customer_churn_10k.csv\n  URL    : https://raw.githubusercontent.com/sharmaroshan/Churn-Modelling-Dataset/master/Churn_Modelling.csv\n  Note   : 10k bank customers (CreditScore, Tenure, Balance, IsActive, Exited)\n  Status : SUCCESS\n  Audit  : rows=10,000 | cols(14)=['RowNumber', 'CustomerId', 'Surname', 'CreditScore', 'Geography', 'Gender']...\n\n- File   : uci_iranian_telecom_churn.csv\n  URL    : https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset\n  Note   : Telecom churn with explicit Complains, Usage, Subscription Length & Churn\n  Status : SUCCESS\n  Audit  : rows=3,150 | cols(14)=['Call  Failure', 'Complains', 'Subscription  Length', 'Charge  Amount', 'Seconds of Use', 'Frequency of use']...\n"
+}

@@ -1,0 +1,4 @@
+flowchart LR
+  A[Customer Profile / CSV] --> B[ColumnTransformer: StandardScaler + OneHotEncoder]
+  B --> C[ONNX Runtime CPU: churn_risk_lite.onnx]
+  C --> D[Churn Probability + Risk Band + Outreach Priority & Drivers]

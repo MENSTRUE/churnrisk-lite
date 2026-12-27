@@ -1,0 +1,71 @@
+{
+  "project": "Day 74 - ChurnRisk Lite",
+  "champion_model": "mlp_pytorch",
+  "classes": [
+    "retained",
+    "churn_risk"
+  ],
+  "optimal_threshold": 0.62,
+  "n_processed_features": 45,
+  "onnx_validation": {
+    "onnx_file": "churn_risk_lite.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "customer_features",
+    "max_abs_diff": 1.1920928955078125e-07,
+    "passed": true,
+    "median_ms_cpu": 0.0274
+  },
+  "test_metrics": {
+    "roc_auc": 0.8396766760883964,
+    "pr_auc": 0.6311159034624697,
+    "f1": 0.627831715210356,
+    "precision": 0.5689149560117303,
+    "recall": 0.7003610108303249,
+    "balanced_acc": 0.7552192651050849,
+    "accuracy": 0.7811607992388202,
+    "threshold": 0.62
+  },
+  "top_features": [
+    {
+      "feature": "num__tenure",
+      "importance": 1.308203
+    },
+    {
+      "feature": "cat__Contract_Two year",
+      "importance": 0.851613
+    },
+    {
+      "feature": "cat__Contract_Month-to-month",
+      "importance": 0.699539
+    },
+    {
+      "feature": "num__TotalCharges",
+      "importance": 0.652705
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "importance": 0.282912
+    },
+    {
+      "feature": "cat__InternetService_DSL",
+      "importance": 0.267421
+    },
+    {
+      "feature": "cat__PaperlessBilling_No",
+      "importance": 0.264155
+    },
+    {
+      "feature": "cat__PhoneService_Yes",
+      "importance": 0.258843
+    },
+    {
+      "feature": "cat__MultipleLines_No",
+      "importance": 0.248134
+    },
+    {
+      "feature": "cat__OnlineSecurity_Yes",
+      "importance": 0.240926
+    }
+  ]
+}

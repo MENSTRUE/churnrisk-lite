@@ -1,0 +1,12 @@
+{
+  "split_strategy": "Full MD5 feature-row deduplication before stratified 70/15/15 split",
+  "raw_total": 7043,
+  "clean_unique_counts": {
+    "train": 4902,
+    "val": 1050,
+    "test": 1051
+  },
+  "duplicates_removed": 40,
+  "cross_split_md5_overlap": 0,
+  "verified_disjoint": true
+}

@@ -1,0 +1,4 @@
+split,n_rows,churn_pos,churn_rate
+train,4902,1293,0.2638
+val,1050,277,0.2638
+test,1051,277,0.2636
